@@ -1,0 +1,4 @@
+[submodule "Dumper/libs/UnityResolve"]
+	path = Dumper/libs/UnityResolve
+	url = https://github.com/KyuubiRan/UnityResolve.hpp.git
+	branch = main
