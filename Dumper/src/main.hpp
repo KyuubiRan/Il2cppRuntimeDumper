@@ -40,10 +40,8 @@ static void Run(HMODULE* phModule)
     printf_s("Start dumping...\n");
     UnityResolve::DumpToFile(p);
     printf_s("Finished dumping!\n");
-
-    printf_s("Unloading...\n");
-    Sleep(5000);
-
+    
+    EnableMenuItem(GetSystemMenu(GetConsoleWindow(), FALSE), SC_CLOSE, MF_ENABLED);
     FreeConsole();
     FreeLibraryAndExitThread(*phModule, 0);
 }
