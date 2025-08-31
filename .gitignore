@@ -1,0 +1,9 @@
+﻿/.idea/
+/.vs/
+/.vscode/
+/bin/
+/build/
+/Dumper/Dumper.vcxproj.filters
+/Dumper/Dumper.vcxproj.user
+/Injector/Injector.vcxproj.filters
+/Injector/Injector.vcxproj.user
